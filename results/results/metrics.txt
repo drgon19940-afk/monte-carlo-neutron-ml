@@ -1,0 +1,27 @@
+Monte Carlo Neutron Transport — ML Results
+==================================================
+
+Dataset rows  : 10,000
+Features      : ['sigma_s', 'sigma_a', 'sigma_f', 'sigma_t', 'avg_collisions', 'avg_scatters']
+Target        : fission_rate
+Train / Test  : 8,000 / 2,000
+
+── Test Set Results ──────────────────────────────
+  Model                       R²     RMSE      MAE
+  ──────────────────────────────────────────
+  Linear Regression       0.9052   0.0414   0.0322
+  Random Forest           0.9881   0.0147   0.0115
+  Gradient Boosting       0.9884   0.0145   0.0113
+
+── Cross-Validation (5-fold R²) ──────────────────
+  Linear Regression       mean=0.9020  std=0.0021
+  Random Forest           mean=0.9877  std=0.0004
+  Gradient Boosting       mean=0.9881  std=0.0002
+
+── Overfitting Check ─────────────────────────────
+  Linear Regression       train=0.9024  test=0.9052  gap=-0.0028  ✓
+  Random Forest           train=0.9983  test=0.9881  gap=0.0102  ✓
+  Gradient Boosting       train=0.9905  test=0.9884  gap=0.0021  ✓
+
+── Best Model: Gradient Boosting ──
+  R²=0.9884  RMSE=0.0145  MAE=0.0113
