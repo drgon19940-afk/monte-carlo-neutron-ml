@@ -1,0 +1,3 @@
+region,xmin,xmax,ymin,ymax,zmin,zmax,material
+fuel,2,18,2,18,2,18,U235
+reflector,0,20,0,20,0,20,Graphite
